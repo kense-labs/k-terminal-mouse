@@ -1,0 +1,8 @@
+{
+  "scope": "终端 SGR/X10 鼠标协议解码器，校验按键编码与 1-based 终端行列坐标并转换为 0-based 单元格索引。",
+  "domain": "按键编号、行列坐标、视口边界与按下/释放状态共 48 组鼠标协议验证。",
+  "mutant": [
+    "    if col < 1 || col > max_cols || row < 1 || row > max_rows {",
+    "    if col < 0 || row < 0 {"
+  ]
+}
