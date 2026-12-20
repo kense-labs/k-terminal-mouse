@@ -1,7 +1,7 @@
 namespace terminal_mouse;
 
 import std;
-import .internal.core;
+import .internal.terminal_mouse_core;
 
 struct MouseEvent {
     ok:      bool = false,
@@ -20,7 +20,7 @@ fn mouse_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn read_pointer(code: i64, col: i64, row: i64, max_cols: i64, max_rows: i64, pressed: bool) -> MouseEvent {
-    let btn = core::button_kind(code);
+    let btn = terminal_mouse_core::button_kind(code);
     if btn == 0 || max_cols <= 0 || max_rows <= 0 {
         return MouseEvent { ok: false, rc: 1, .. };
     }

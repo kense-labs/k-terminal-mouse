@@ -1,4 +1,4 @@
-namespace core;
+namespace terminal_mouse_core;
 
 fn button_kind(code: i64) -> i64 {
     if code == 0 { return 1; } // left
