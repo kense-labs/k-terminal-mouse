@@ -1,6 +1,6 @@
 # k-terminal-mouse
 
-K1244 · 鼠标协议 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1244 · 鼠标协议 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 终端 SGR/X10 鼠标协议解码器，校验按键编码与 1-based 终端行列坐标并转换为 0-based 单元格索引。
 
@@ -11,7 +11,7 @@ K1244 · 鼠标协议 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import terminal_mouse;`：
 
 ```sh
-k add kense-labs/k-terminal-mouse --version "^0.1.0"
+k add kense-labs/k-terminal-mouse --version "^0.1.1"
 k lock
 k audit
 ```
