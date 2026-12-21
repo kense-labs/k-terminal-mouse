@@ -1,6 +1,6 @@
 namespace terminal_mouse_core;
 
-fn button_kind(code: i64) -> i64 {
+inline fn button_kind(code: i64) -> i64 {
     if code == 0 { return 1; } // left
     if code == 1 { return 2; } // middle
     if code == 2 { return 3; } // right
